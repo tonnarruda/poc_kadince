@@ -1,0 +1,18 @@
+{
+  "name": "kadince-e2e-tests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "E2E tests for Kadince (Playwright + Screenplay pattern) — POC",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://qat.kadince.dev/login"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

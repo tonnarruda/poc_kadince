@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+storageState.json
+.env
+*.local
+.claude/settings.local.json
+.DS_Store
